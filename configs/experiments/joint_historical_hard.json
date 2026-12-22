@@ -1,0 +1,27 @@
+{
+  "manifest": "data/manifest.csv",
+  "output": "outputs/joint_historical_hard",
+  "device": "cpu",
+  "seed": 42,
+  "size": 224,
+  "smoke_model": false,
+  "epochs": 100,
+  "batch_size": 4,
+  "classification_lr": 0.001,
+  "segmentation_lr": 0.0001,
+  "alpha": 1,
+  "beta": 1,
+  "gamma": 1,
+  "templates": "data/templates",
+  "model_options": {
+    "extra_residual": true,
+    "use_kan": true,
+    "use_cbam": true,
+    "use_ccsa": true,
+    "segmenter_normalization": "symmetric"
+  },
+  "loss_mode": "historical_hard",
+  "segmentation_loss": "source_weighted",
+  "experiment_name": "joint_historical_hard",
+  "evaluation_task": "joint"
+}

@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+data/
+outputs/
+checkpoints/
+*.pth
+*.pt
+*.npy
+*.npz
+.env
+.env.*
+.DS_Store
+# Local author-review notes; algorithms and limitations are documented in METHODS.md.
+docs/IMPLEMENTATION_AUDIT.md
+docs/EXPERIMENT_MATRIX.md
+# Local setup instructions also contain internal author-review findings.
+开始使用.md

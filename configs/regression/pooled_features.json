@@ -1,0 +1,7 @@
+{
+  "features": "outputs/ihc_features.csv",
+  "targets": "data/targets.csv",
+  "output": "outputs/regression_pooled",
+  "columns": "Total_H,Total_L",
+  "seed": 42
+}

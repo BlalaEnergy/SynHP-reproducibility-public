@@ -1,0 +1,25 @@
+{
+  "manifest": "data/manifest.csv",
+  "output": "outputs/uct_ccsa_ecct",
+  "device": "cpu",
+  "seed": 42,
+  "size": 224,
+  "smoke_model": false,
+  "epochs": 100,
+  "batch_size": 4,
+  "classification_lr": 0.001,
+  "segmentation_lr": 0.0001,
+  "alpha": 0,
+  "beta": 1,
+  "gamma": 0,
+  "templates": "data/templates",
+  "model_options": {
+    "use_cbam": true,
+    "use_ccsa": true,
+    "segmenter_normalization": "symmetric"
+  },
+  "loss_mode": "soft",
+  "segmentation_loss": "source_weighted",
+  "experiment_name": "uct_ccsa_ecct",
+  "evaluation_task": "segmentation"
+}

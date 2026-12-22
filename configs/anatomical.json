@@ -1,0 +1,25 @@
+{
+  "manifest": "data/manifest.csv",
+  "output": "outputs/anatomical_seed42",
+  "device": "cpu",
+  "seed": 42,
+  "size": 224,
+  "smoke_model": false,
+  "epochs": 100,
+  "batch_size": 4,
+  "classification_lr": 0.001,
+  "segmentation_lr": 0.0001,
+  "alpha": 1.0,
+  "beta": 1.0,
+  "gamma": 1.0,
+  "templates": "data/templates",
+  "loss_mode": "soft",
+  "segmentation_loss": "source_weighted",
+  "model_options": {
+    "use_kan": true,
+    "extra_residual": true,
+    "use_cbam": true,
+    "use_ccsa": true,
+    "segmenter_normalization": "symmetric"
+  }
+}

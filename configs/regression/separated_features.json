@@ -1,0 +1,7 @@
+{
+  "features": "outputs/ihc_features.csv",
+  "targets": "data/targets.csv",
+  "output": "outputs/regression_separated",
+  "columns": "H1,H2,L1,L2,H2_H1,L2_L1,H2_L2,H1_L1",
+  "seed": 42
+}
